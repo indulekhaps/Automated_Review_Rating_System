@@ -1,0 +1,17 @@
+# Ignore raw datasets
+data/raw/
+
+# Ignore generated datasets
+data/balanced/
+data/imbalanced/
+data/processed/
+
+# Ignore trained models
+models/*.pkl
+
+# Ignore notebook checkpoints
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# OS junk
+.DS_Store
